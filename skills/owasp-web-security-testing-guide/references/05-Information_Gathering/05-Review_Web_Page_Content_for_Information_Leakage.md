@@ -107,7 +107,7 @@ For example, if testers find a Google Map API Key, they can check if this API Ke
 ```html
 <script type="application/json">
 ...
-{"GOOGLE_MAP_API_KEY":"AIzaSyDUEBnKgwiqMNpDplT6ozE4Z0XxuAbqDi4", "RECAPTCHA_KEY":"6LcPscEUiAAAAHOwwM3fGvIx9rsPYUq62uRhGjJ0"}
+{"GOOGLE_MAP_API_KEY":"AIzaSy_EXAMPLE_KEY_REDACTED", "RECAPTCHA_KEY":"6L_EXAMPLE_RECAPTCHA_KEY_REDACTED"}
 ...
 </script>
 ```

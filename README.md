@@ -19,9 +19,18 @@ It gives Claude the complete OWASP methodology for web application and API penet
 
 ### Claude Code (plugin)
 
-```bash
+Type these in the Claude Code message box (they are slash commands, not shell commands):
+
+```text
 /plugin marketplace add selimozbas/owasp-web-security-testing-guide-skill
 /plugin install owasp-web-security-testing-guide@owasp-web-security-testing-guide
+```
+
+Or run the equivalent CLI commands in a terminal:
+
+```bash
+claude plugin marketplace add selimozbas/owasp-web-security-testing-guide-skill
+claude plugin install owasp-web-security-testing-guide@owasp-web-security-testing-guide
 ```
 
 ### Claude Code (manual)
