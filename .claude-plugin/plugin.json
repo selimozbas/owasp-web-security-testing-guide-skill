@@ -1,0 +1,10 @@
+{
+  "name": "owasp-web-security-testing-guide",
+  "version": "1.0.0",
+  "description": "OWASP Web Security Testing Guide (WSTG) as a Claude skill: the complete OWASP methodology for web application and API penetration testing, with all WSTG test cases, a checklist, and a reporting format.",
+  "author": { "name": "selimozbas", "url": "https://github.com/selimozbas" },
+  "homepage": "https://github.com/selimozbas/owasp-web-security-testing-guide-skill",
+  "repository": "https://github.com/selimozbas/owasp-web-security-testing-guide-skill",
+  "license": "CC-BY-SA-4.0",
+  "keywords": ["owasp", "wstg", "web-security-testing-guide", "security-testing", "penetration-testing", "pentest", "appsec", "web-security", "api-security", "bug-bounty"]
+}
